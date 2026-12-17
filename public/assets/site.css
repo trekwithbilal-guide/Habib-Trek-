@@ -131,3 +131,23 @@ blockquote{margin:0 0 18px;font:italic 500 clamp(21px,2.4vw,26px)/1.35 Fraunces,
 .gal.v>.vt{flex-basis:min(62vw,300px)}.gal .vt video{aspect-ratio:9/16}
 .skigrid{display:grid;gap:22px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}.skid{margin:10px 0 14px}.skid summary{cursor:pointer;font-weight:600;color:var(--sky);padding:6px 0}.skid .days{margin-top:10px}
 .gal img{cursor:zoom-in}.lb{position:fixed;inset:0;z-index:1000;background:rgba(8,14,20,.94);display:flex;align-items:center;justify-content:center}.lb[hidden]{display:none}.lb figure{margin:0;max-width:96vw;max-height:92vh;display:flex;flex-direction:column;align-items:center;gap:10px}.lb img{max-width:96vw;max-height:90vh;width:auto;height:auto;object-fit:contain;border-radius:8px}.lb button{position:absolute;background:rgba(255,255,255,.14);color:#fff;border:0;border-radius:50%;width:48px;height:48px;font-size:30px;line-height:1;cursor:pointer}.lb button:focus-visible{outline:2px solid #fff;outline-offset:2px}.lbx{top:14px;right:14px}.lbp{left:10px;top:50%;transform:translateY(-50%)}.lbn{right:10px;top:50%;transform:translateY(-50%)}.lb button[hidden]{display:none}
+.gal.wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(46%,220px),1fr));gap:10px;overflow:visible;margin:18px 0 26px}.gal.wall>*{flex:none;margin:0}.gal.wall img{aspect-ratio:1/1;border-radius:10px}.gal.wall.v{grid-template-columns:repeat(auto-fill,minmax(min(46%,240px),1fr))}.gal.wall .vt video{aspect-ratio:9/16}.gal.wall figcaption{font-size:14px;color:var(--soft);margin-top:6px;line-height:1.35}
+/* mobile menu v2 */
+.ov{background:radial-gradient(120% 70% at 85% 0%,#1a4566 0%,#0c2232 55%,#08151f 100%)}
+.ovlang{display:flex;gap:8px;margin:10px 0 18px}
+.ovlang a,.ovlang span,.hlang a,.hlang span{min-width:50px;text-align:center;padding:8px 14px;border-radius:999px;font-weight:700;font-size:15px;letter-spacing:.04em;text-decoration:none;line-height:1.2}
+.ovlang a{color:#fff!important;border:1px solid rgba(255,255,255,.3)}
+.ovlang .on,.hlang .on{background:#fff;color:#0c2232;border:1px solid #fff}
+.ov nav.ovgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 auto}
+.ov nav.ovgrid a{display:flex;align-items:center;gap:12px;min-height:64px;padding:12px 14px;border:1px solid rgba(255,255,255,.1);border-radius:16px;background:rgba(255,255,255,.06);color:#fff;text-transform:none;font-size:16px;font-weight:600;letter-spacing:0;line-height:1.2;transition:background .2s,border-color .2s}
+.ov nav.ovgrid a:hover,.ov nav.ovgrid a:active{background:rgba(255,255,255,.13);color:#fff}
+.ov nav.ovgrid a[aria-current]{background:rgba(233,162,59,.16);border-color:var(--sun)}
+.ovgrid svg{flex:0 0 26px;width:26px;height:26px;color:var(--sun)}
+.ov:not([hidden]) .ovgrid a{animation:ovin .38s cubic-bezier(.2,.7,.3,1) both}
+.ovgrid a:nth-child(2){animation-delay:.03s}.ovgrid a:nth-child(3){animation-delay:.06s}.ovgrid a:nth-child(4){animation-delay:.09s}.ovgrid a:nth-child(5){animation-delay:.12s}.ovgrid a:nth-child(6){animation-delay:.15s}.ovgrid a:nth-child(7){animation-delay:.18s}.ovgrid a:nth-child(8){animation-delay:.21s}.ovgrid a:nth-child(9){animation-delay:.24s}.ovgrid a:nth-child(10){animation-delay:.27s}
+@keyframes ovin{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.ovfoot{flex-wrap:nowrap;gap:12px;margin-top:22px}.ovfoot .btn{flex:1;justify-content:center;text-align:center}
+.ovwa{flex:0 0 52px;width:52px;height:52px;border-radius:50%;background:#25d366;color:#fff;display:flex;align-items:center;justify-content:center}
+.hlang{display:none}
+@media(max-width:1020px){.hlang{display:flex;gap:8px;margin-bottom:18px}.hlang a{color:#fff!important;border:1px solid rgba(255,255,255,.55);background:rgba(0,0,0,.25)}}
+@media(max-height:640px){.ov nav.ovgrid a{min-height:52px;padding:9px 12px}}
