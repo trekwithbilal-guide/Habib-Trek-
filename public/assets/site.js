@@ -10,13 +10,13 @@ if(ov&&bg){bg.addEventListener('click',()=>setM(true));$('.ovx').addEventListene
 $$('[data-gal]').forEach(b=>b.addEventListener('click',()=>{const g=document.getElementById(b.dataset.gal);g.scrollBy({left:(b.dataset.dir==='1'?1:-1)*g.clientWidth*.8,behavior:'smooth'})}));
 // gallery lightbox: tap a photo to see it full screen
 {const big=i=>{const ss=i.getAttribute('srcset');if(!ss)return i.currentSrc||i.src;const c=ss.split(',').map(x=>x.trim().split(/\s+/));c.sort((a,b)=>parseInt(b[1])-parseInt(a[1]));return new URL(c[0][0],location.href).href};
- let lb,im,cap,list=[],k=0,last;
- const show=()=>{const i=list[k];im.src=big(i);im.alt=i.alt;cap.textContent=i.alt||'';lb.querySelector('.lbp').hidden=lb.querySelector('.lbn').hidden=list.length<2};
+ let lb,im,list=[],k=0,last;
+ const show=()=>{const i=list[k];im.src=big(i);im.alt=i.alt;lb.querySelector('.lbp').hidden=lb.querySelector('.lbn').hidden=list.length<2};
  const close=()=>{lb.hidden=true;document.body.style.overflow='';im.removeAttribute('src');last&&last.focus()};
  const go=d=>{k=(k+d+list.length)%list.length;show()};
  const build=()=>{lb=document.createElement('div');lb.className='lb';lb.hidden=true;lb.setAttribute('role','dialog');lb.setAttribute('aria-modal','true');
-  lb.innerHTML='<button class="lbx" aria-label="Close">×</button><button class="lbp" aria-label="Previous">‹</button><figure><img alt=""><figcaption></figcaption></figure><button class="lbn" aria-label="Next">›</button>';
-  document.body.appendChild(lb);im=lb.querySelector('img');cap=lb.querySelector('figcaption');
+  lb.innerHTML='<button class="lbx" aria-label="Close">×</button><button class="lbp" aria-label="Previous">‹</button><figure><img alt=""></figure><button class="lbn" aria-label="Next">›</button>';
+  document.body.appendChild(lb);im=lb.querySelector('img');
   lb.querySelector('.lbx').addEventListener('click',close);lb.querySelector('.lbp').addEventListener('click',e=>{e.stopPropagation();go(-1)});lb.querySelector('.lbn').addEventListener('click',e=>{e.stopPropagation();go(1)});
   lb.addEventListener('click',e=>{if(e.target===lb||e.target.tagName==='FIGURE')close()});
   let x0=null;lb.addEventListener('touchstart',e=>{x0=e.touches.length===1?e.touches[0].clientX:null},{passive:true});
