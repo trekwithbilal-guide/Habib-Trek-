@@ -156,3 +156,4 @@ blockquote{margin:0 0 18px;font:italic 500 clamp(21px,2.4vw,26px)/1.35 Fraunces,
 .reg{opacity:.8;font-size:13px}.regp{text-align:center;font-size:14px;color:var(--soft);margin:14px auto 0}
 .stats .wrap{grid-template-columns:repeat(4,1fr)}@media(max-width:700px){.stats .wrap{grid-template-columns:1fr 1fr;row-gap:18px}}
 .stats a.st{border:1px solid rgba(233,162,59,.55);border-radius:14px;padding:8px 6px;background:rgba(233,162,59,.08)}.stats .go{font-style:normal;font-weight:700;font-size:13px;color:var(--sun);margin-top:4px}.stats strong{font-weight:700;opacity:1}.stats .reg4 span{font-size:12px}
+.stats a.st{border:0;padding:0;background:none;border-radius:0}
